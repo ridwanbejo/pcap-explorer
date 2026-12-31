@@ -1,0 +1,37 @@
+{
+  "name": "pcap-explorer",
+  "version": "0.1.0",
+  "description": "3D packet capture (pcap / pcapng) explorer built with Electron and React Three Fiber",
+  "main": "./out/main/index.js",
+  "private": true,
+  "scripts": {
+    "setup": "npm install react react-dom three @react-three/fiber @react-three/drei zustand && npm install -D electron electron-vite vite @vitejs/plugin-react typescript @types/node @types/react @types/react-dom @types/three",
+    "predev": "node scripts/brand-electron.ts",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "inspect": "node scripts/inspect.ts",
+    "demo:generate": "node scripts/make-demo-pcap.ts",
+    "demo:wifi": "node scripts/make-wifi-pcap.ts"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-vite": "^6.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
